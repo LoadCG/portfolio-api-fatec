@@ -1,163 +1,196 @@
-# Cauan Gabriel
+<div align="center">
 
-![Foto de Cauan Gabriel](foto-cauan.png)
+**FACULDADE DE TECNOLOGIA DE SÃO JOSÉ DOS CAMPOS**  
+**FATEC PROFESSOR JESSEN VIDAL**
 
-Sou Cauan Gabriel, estudante de Análise e Desenvolvimento de Sistemas (ADS) na Fatec São José dos Campos, Prof. Jessen Vidal. Minha trajetória no ensino superior começou na Fatec Taubaté. Como aquela unidade não adotava a metodologia de Aprendizagem por Projetos Integradores (API), não cursei a API-1. Para continuar minha formação em ADS e ter contato com essa metodologia prática e interdisciplinar, ingressei na Fatec São José dos Campos, onde participei das APIs dos semestres 2, 3 e 4, apresentadas neste portfólio.
+<br>
 
-Profissionalmente, trabalho na Agência Wiks. Iniciei na empresa como designer gráfico e fui promovido para a área de desenvolvimento. Hoje atuo como desenvolvedor full-stack em sistemas web, CRMs e páginas institucionais, usando tecnologias como React, Next.js e PHP. Minha rotina combina os estudos pela manhã com o trabalho à tarde e à noite; mantenho também projetos pessoais e busco aprofundar meus conhecimentos em desenvolvimento front-end, UI/UX e engenharia de software.
+**CAUAN GABRIEL**
 
-## Contatos
+<br><br>
+
+# PORTFÓLIO DE APRENDIZAGEM POR PROJETOS INTEGRADOS (API)
+
+**Projetos dos semestres 2, 3 e 4 de Análise e Desenvolvimento de Sistemas**
+
+<br><br>
+
+São José dos Campos  
+2026
+
+</div>
+
+---
+
+<div align="center">
+
+**CAUAN GABRIEL**
+
+<br>
+
+# PORTFÓLIO DE APRENDIZAGEM POR PROJETOS INTEGRADOS (API)
+
+**Projetos dos semestres 2, 3 e 4 de Análise e Desenvolvimento de Sistemas**
+
+</div>
+
+<br><br>
+
+> Portfólio acadêmico apresentado à Faculdade de Tecnologia de São José dos Campos — Prof. Jessen Vidal — como registro dos projetos de Aprendizagem por Projetos Integrados desenvolvidos no curso de Análise e Desenvolvimento de Sistemas.
+
+<div align="center">
+
+São José dos Campos  
+2026
+
+</div>
+
+---
+
+<div align="center">
+
+## AGRADECIMENTOS
+
+</div>
+
+Agradeço à Faculdade de Tecnologia de São José dos Campos e aos professores que acompanharam minha formação em Análise e Desenvolvimento de Sistemas. Agradeço também às empresas parceiras Youtan, DM e PRO4TECH pelos desafios propostos e aos colegas das equipes Capyjavas, Ctrl+Z e Galáticos pela colaboração ao longo dos projetos.
+
+---
+
+<div align="center">
+
+## RESUMO
+
+</div>
+
+Este trabalho reúne três projetos de Aprendizagem por Projetos Integrados desenvolvidos por Cauan Gabriel durante o curso de Análise e Desenvolvimento de Sistemas da Fatec São José dos Campos, entre 2025 e 2026. As iniciativas partiram de desafios apresentados pelas empresas Youtan, DM e PRO4TECH e foram realizadas em equipe com entregas incrementais. O Capyjavas é uma aplicação desktop para centralizar Planos de Desenvolvimento Individual e acompanhar metas e resultados de colaboradores. O Ctrl+Z é uma plataforma de análise de crédito que organiza dados públicos do Banco Central do Brasil em indicadores, séries históricas e um ranking de oportunidades regionais. O Sinapse é uma plataforma web para estruturar requisitos e preservar conhecimento técnico de projetos, com busca contextual e recursos de Inteligência Artificial. O texto destaca as contribuições do autor: desenvolvimento de telas, dashboards, APIs, visualizações e regras de qualidade, além da facilitação Scrum no quarto semestre. O autor não cursou a API-1 porque estudava na Fatec Taubaté, unidade que não adota essa metodologia.
+
+**Palavras-chave:** Aprendizagem por Projetos Integrados; Scrum; desenvolvimento de software; análise de crédito; engenharia de requisitos.
+
+---
+
+<div align="center">
+
+## ABSTRACT
+
+</div>
+
+This work presents three Integrated Project-Based Learning (API) projects developed by Cauan Gabriel during the Systems Analysis and Development program at Fatec São José dos Campos between 2025 and 2026. The projects addressed challenges proposed by Youtan, DM, and PRO4TECH and were delivered collaboratively in iterative cycles. Capyjavas is a desktop application that centralizes Individual Development Plans and tracks employee goals and results. Ctrl+Z is a credit analysis platform that organizes public data from the Central Bank of Brazil into indicators, historical series, and a regional opportunity ranking. Sinapse is a web platform for structuring software requirements and preserving project knowledge, with contextual search and Artificial Intelligence features. This portfolio describes the author's contributions to screens, dashboards, APIs, visualizations, and quality rules, as well as Scrum facilitation during the fourth semester. The author did not take API-1 because he was studying at Fatec Taubaté, which does not use this methodology.
+
+**Keywords:** Integrated Project-Based Learning; Scrum; software development; credit analysis; requirements engineering.
+
+---
+
+<div align="center">
+
+## SUMÁRIO
+
+</div>
+
+1. [INTRODUÇÃO](#introducao)  
+   1.1 [CONTATOS](#contatos)  
+2. [PROJETOS](#projetos)  
+   2.1 [Ano 1 — 2º semestre (2025-2): Capyjavas](#api2)  
+   2.2 [Ano 2 — 1º semestre (2026-1): Ctrl+Z](#api3)  
+   2.3 [Ano 2 — 2º semestre (2026-2): Sinapse](#api4)  
+3. [CONSIDERAÇÕES FINAIS](#consideracoes-finais)  
+   [REFERÊNCIAS BIBLIOGRÁFICAS](#referencias-bibliograficas)  
+   [CONTATOS](#contatos)
+
+---
+
+<a id="introducao"></a>
+
+## 1. INTRODUÇÃO
+
+Este trabalho apresenta os projetos de Aprendizagem por Projetos Integrados (API) desenvolvidos por Cauan Gabriel no curso de Análise e Desenvolvimento de Sistemas (ADS) da Faculdade de Tecnologia de São José dos Campos — Prof. Jessen Vidal. Minha trajetória no ensino superior começou na Fatec Taubaté. Como aquela unidade não adota a metodologia API, não cursei a API-1. Ao ingressar na Fatec São José dos Campos, passei a desenvolver projetos integradores e participei das APIs dos semestres 2, 3 e 4, reunidas neste portfólio.
+
+A metodologia API aproxima os conteúdos do curso de desafios de empresas e instituições. Os projetos descritos neste documento foram desenvolvidos em equipes, com organização de tarefas e entregas por ciclos. Os desafios trataram da gestão de Planos de Desenvolvimento Individual, da análise regional de oportunidades de crédito e da estruturação de requisitos e conhecimento em fábricas de software.
+
+As soluções exploraram Java e JavaFX, Python e FastAPI, TypeScript e React, bancos de dados relacionais, visualização de dados, busca e recursos de Inteligência Artificial. Minha atuação também evoluiu entre os projetos: fui desenvolvedor no Capyjavas e no Ctrl+Z; no Sinapse, exerci o papel de Scrum Master e também contribuí com implementação, testes, integração e qualidade do produto.
+
+Profissionalmente, trabalho na Agência Wiks. Iniciei como designer gráfico e fui promovido à área de desenvolvimento. Atualmente atuo como desenvolvedor full-stack em sistemas web, CRMs e páginas institucionais. A experiência profissional e os projetos acadêmicos complementam minha formação e meu interesse por desenvolvimento front-end, UI/UX e engenharia de software.
+
+O capítulo 2 apresenta os projetos em ordem cronológica, seus problemas, soluções, tecnologias e contribuições pessoais. O capítulo 3 sintetiza os aprendizados e a evolução entre as APIs.
+
+<a id="contatos"></a>
+
+### 1.1 CONTATOS
 
 - [GitHub](https://github.com/LoadCG)
 - [LinkedIn](https://www.linkedin.com/in/cauangabrielsrn)
 - [Portfólio pessoal](https://cauangabriel.com.br)
 - [E-mail institucional](mailto:cauan.nascimento@aluno.cps.sp.gov.br)
 
-## Meus Principais Conhecimentos
+## 2. PROJETOS
 
-Tenho interesse especial em desenvolvimento de interfaces e aplicações web, mantendo uma base full-stack para compreender e integrar diferentes partes de um produto. Quero continuar aprimorando:
+Os projetos API deste portfólio correspondem às atividades realizadas nos semestres 2, 3 e 4 do curso, entre 2025 e 2026. Cada iniciativa partiu de uma demanda apresentada por empresa parceira e foi desenvolvida em equipe. A tabela a seguir resume os projetos e direciona aos respectivos repositórios.
 
-- React e TypeScript para construção de interfaces e aplicações web;
-- HTML, CSS e Tailwind CSS para estrutura, estilo e responsividade;
-- JavaScript para lógica e interatividade no front-end;
-- Python e FastAPI para serviços e APIs;
-- Java e JavaFX para aplicações desktop;
-- SQL e modelagem relacional, com experiência em MySQL e PostgreSQL;
-- Git e GitHub para versionamento, revisão e colaboração em equipe;
-- Scrum, organização de backlog e facilitação do trabalho em equipe.
+**Tabela 1 — Projetos de Aprendizagem por Projetos Integrados**
 
-## Meus Projetos
+| Semestre | Projeto | Solução | Repositório |
+|---|---|---|---|
+| 2º semestre (2025-2) | Capyjavas — Sistema de PDI | Aplicação desktop para gestão de planos, metas e resultados de colaboradores | [GitHub](https://github.com/eloa-ramos/Capyjavas) |
+| 3º semestre (2026-1) | Ctrl+Z — Análise de Crédito | Plataforma de análise regional baseada em dados públicos do Banco Central | [GitHub](https://github.com/CtrlZ-API/API-3Semestre) |
+| 4º semestre (2026-2) | Sinapse — Requisitos e Conhecimento | Plataforma web para organizar requisitos e consultar conhecimento técnico com apoio de IA | [GitHub](https://github.com/Galaticos-API/API-4) |
 
-> Os níveis de proficiência abaixo seguem as categorias do guia da Fatec: ouvi falar; faço/uso com ajuda; faço/uso com autonomia; consigo ensinar. Eles descrevem minha experiência nos projetos e não equivalem a uma certificação.
+*Fonte: Elaborado pelo autor (2026).*
 
-### Segundo semestre — API-2 (2025-2): Capyjavas — Sistema de PDI
+Não cursei a API-1: naquele período, eu era estudante da Fatec Taubaté, unidade que não adota a metodologia de Aprendizagem por Projetos Integrados.
 
-**Empresa parceira:** Youtan, empresa de tecnologia de São José dos Campos. O projeto foi desenvolvido no contexto da API da Fatec São José dos Campos. O repositório identifica Flávio Lins como Product Owner; o professor responsável pelos requisitos não está identificado na documentação consultada.
+<a id="api2"></a>
 
-**Problema:** A equipe de Recursos Humanos da Youtan gerenciava os Planos de Desenvolvimento Individual (PDIs) dos colaboradores por meio de relatórios avulsos. Isso dificultava manter objetivos, metas e documentos organizados e acompanhar resultados por colaborador, área e equipe.
+### 2.1 ANO 1 — 2º SEMESTRE (2025-2)
 
-**Solução:** A equipe desenvolveu uma aplicação desktop para centralizar usuários, áreas, PDIs, objetivos, metas e documentos, com acesso adequado a RH, gestores e colaboradores. O sistema inclui dashboards com indicadores, acompanhamento do progresso e recursos de consulta e exportação, apoiando o acompanhamento do desenvolvimento profissional.
+**Capyjavas — Sistema de Gestão de Planos de Desenvolvimento Individual (PDI).** Período de desenvolvimento: setembro a novembro de 2025. A empresa parceira foi a Youtan, de São José dos Campos, e o problema foi apresentado pela área de Recursos Humanos. A equipe de RH gerenciava os planos de desenvolvimento dos colaboradores por meio de relatórios avulsos, o que dificultava organizar objetivos, metas e documentos e acompanhar resultados. O repositório identifica Flávio Lins como Product Owner; não informa o nome do professor responsável pelos requisitos.
 
-**Repositório:** [github.com/eloa-ramos/Capyjavas](https://github.com/eloa-ramos/Capyjavas)
+Atuei como **desenvolvedor**. A equipe criou uma aplicação desktop para centralizar colaboradores, áreas, PDIs, objetivos, metas e documentos, com visões para RH, gestores e colaboradores. O sistema inclui dashboards com indicadores e acompanhamento do progresso dos planos.
 
-#### Tecnologias Utilizadas
+Minhas contribuições, registradas no [histórico do repositório](https://github.com/eloa-ramos/Capyjavas/commits/main/), incluem implementar o cadastro de usuários com seleção de área por chave estrangeira (`a0ae499`), construir a tela Home e o menu de navegação (`23e7569`), implementar logout (`eada30e`) e indicadores de desempenho no dashboard (`69d3de9`, `ca91930`). Também corrigi o suporte do dashboard aos perfis de RH, gestor e colaborador (`aef576c`), trabalhei na migração da listagem para cartões e ajudei com ajustes de interface e documentação de instalação.
 
-- **Java 17** — linguagem da aplicação, regras de negócio, controladores e acesso aos dados;
-- **JavaFX** — construção da interface desktop e componentes visuais;
-- **FXML** — declaração das telas, conectadas aos controladores Java;
-- **CSS** — estilos e apresentação das telas JavaFX;
-- **MySQL** — persistência de usuários, áreas, PDIs, objetivos, metas e anexos;
-- **JDBC / MySQL Connector** — conexão da aplicação Java com o banco;
-- **Maven** — gerenciamento do projeto e das dependências;
-- **Git e GitHub** — versionamento e colaboração no código;
-- **Trello** — acompanhamento do backlog;
-- **Figma** — prototipação das telas, conforme documentado no repositório.
+Foram utilizadas as seguintes tecnologias: **Java 17**, para a lógica da aplicação, controladores e acesso a dados; **JavaFX**, **FXML** e **CSS**, para construir e apresentar as telas desktop; **MySQL** e **JDBC/MySQL Connector**, para persistir e consultar os dados; e **Maven**, para gerenciar dependências e execução. **Git e GitHub** apoiaram o versionamento e a colaboração, **Trello** acompanhou o backlog e **Figma** foi usado para prototipar as telas (CAPYJAVAS, 2025).
 
-#### Contribuições Pessoais
+<a id="api3"></a>
 
-Atuei como **desenvolvedor**. O histórico Git registra a implementação do cadastro de usuários com seleção de área por chave estrangeira (`a0ae499`), a construção da tela Home e do menu de navegação (`23e7569`), o logout (`eada30e`), os indicadores de desempenho (KPIs) no dashboard (`69d3de9`, `ca91930`) e a correção do dashboard para os perfis de RH, gestor e colaborador (`aef576c`). Também trabalhei na migração da listagem do dashboard para cartões, em ajustes de interface e na documentação de instalação. Essas alterações conectam telas JavaFX/FXML aos controladores e à camada de acesso a dados.
+### 2.2 ANO 2 — 1º SEMESTRE (2026-1)
 
-#### Hard Skills
+**Ctrl+Z — Análise de Crédito.** Período de desenvolvimento: março a junho de 2026. A empresa parceira foi a DM, que atua no setor de serviços financeiros e crédito, em parceria com a Fatec São José dos Campos. O README do projeto menciona o “Professor Jansen Vidal” na descrição da solicitação acadêmica. A DM precisava reunir informações de crédito, inadimplência e indicadores econômicos para comparar regiões brasileiras e avaliar oportunidades de expansão.
 
-- **Java e orientação a objetos** — faço/uso com autonomia em funcionalidades e controladores da aplicação;
-- **JavaFX, FXML e CSS** — faço/uso com autonomia na criação e manutenção das telas;
-- **MySQL e JDBC** — faço/uso com ajuda na persistência e integração com o banco;
-- **Git e GitHub** — faço/uso com autonomia em commits e colaboração no repositório;
-- **Maven** — faço/uso com ajuda no gerenciamento da aplicação e dependências.
+Atuei como **desenvolvedor**. A equipe criou uma plataforma com API e interface de análise que reúne dados públicos do Banco Central do Brasil, apresenta indicadores por estado e período, séries históricas, mapa, gráficos e um ranking regional de oportunidades por score. A solução também inclui filtros, relatórios e uma interface adaptada a dispositivos móveis e tablets.
 
-#### Soft Skills
+No início do projeto, implementei uma API com **FastAPI** para acesso aos dados (`38fdb7c`) e a página inicial com filtros e classificação de estados (`e4fb34b`). Criei funções para captura de dados filtrados (`0738d32`) e o endpoint de ranking de oportunidades com score (`3d0739d`), além de participar da revisão da normalização do cálculo (`f0a9cf3`). Na interface, trabalhei em gráficos históricos com múltiplos indicadores, filtros por estado e correções de escala e overflow (`1576102`, `bdad529`), e contribuí para tornar o dashboard, o mapa, os gráficos, filtros e tabelas responsivos em dispositivos móveis (`f5436d9`, `50bdd85`, `752e335`).
 
-- **Colaboração e atenção aos perfis de usuário:** ao integrar o dashboard, corrigi a lógica da tela Home para dar suporte aos três perfis previstos no sistema — RH, gestor e colaborador (`aef576c`). Esse ajuste alinhou a visualização às responsabilidades distintas dos usuários, em vez de exibir o mesmo fluxo para todos.
-- **Atenção à experiência do usuário:** respondi a necessidades identificadas no uso do sistema ao ajustar o carregamento de PDIs, a disposição de botões e a rolagem do dashboard (`66ae1eb`) e ao organizar os indicadores em cartões (`0293be9`).
-- **Organização e comunicação técnica:** contribuí para a documentação do README e do manual de instalação, corrigindo instruções para que outras pessoas pudessem configurar o ambiente Java/JavaFX.
+O projeto utilizou **Python** e **FastAPI** na API e nos endpoints; **Pandas** nos scripts de coleta para organizar, concatenar e converter os dados do Banco Central; **TypeScript**, **HTML** e **CSS** na interface, nos filtros e nas visualizações; e dados abertos do Banco Central como fonte dos indicadores. **Figma** apoiou a prototipação, **ClickUp** o planejamento e acompanhamento das tarefas, e **Git/GitHub** o versionamento e a integração do trabalho da equipe. O repositório também disponibiliza um notebook Google Colab para acesso aos dados (CTRLZ-API, 2026).
 
-### Terceiro semestre — API-3 (2026-1): Ctrl+Z — Análise de Crédito
+<a id="api4"></a>
 
-**Empresa parceira:** DM, empresa do setor de serviços financeiros e crédito, em parceria com a Fatec São José dos Campos. O README identifica o Prof. Jansen Vidal como responsável pela solicitação acadêmica do projeto.
+### 2.3 ANO 2 — 2º SEMESTRE (2026-2)
 
-**Problema:** A DM precisava de apoio para avaliar oportunidades de crédito e o nível de endividamento em diferentes regiões do Brasil. Os dados econômicos e de crédito estavam dispersos, o que tornava menos direta a comparação de estados e períodos e a identificação de oportunidades ou riscos.
+**Sinapse — Base Inteligente de Requisitos e Conhecimento.** Período de desenvolvimento: agosto a novembro de 2026. A empresa parceira foi a PRO4TECH — Digital Tech Transformation, fábrica de software que trabalha com squads e práticas de DevOps. O projeto foi realizado pelo Grupo Galáticos na Fatec São José dos Campos, sob orientação do Prof. Jessen Vidal. O desafio envolvia a falta de padrão na especificação de requisitos, a dispersão do conhecimento técnico, o baixo reaproveitamento de soluções e a dificuldade de contextualizar novos integrantes.
 
-**Solução:** A equipe reuniu dados públicos do Banco Central e criou uma plataforma com API e interface de análise. O sistema apresenta indicadores por estado e período, séries históricas, mapas e gráficos, classificação de oportunidades por score e recursos de filtragem. Também contempla relatórios e uma interface responsiva para apoiar análises em diferentes dispositivos.
+Atuei como **Scrum Master** e também contribuí com o desenvolvimento. A equipe implementou uma plataforma web que organiza o backlog em projetos, épicos, features, PBIs e critérios de aceitação, centraliza documentos e decisões e oferece busca contextual e recursos de IA com recuperação de evidências.
 
-**Repositório:** [github.com/CtrlZ-API/API-3Semestre](https://github.com/CtrlZ-API/API-3Semestre)
+Como Scrum Master, registrei as atribuições iniciais das tarefas, a rastreabilidade do planejamento e as validações de sprint (`5f42a2f`, `2ad30fe`, `f71e472`, `7e882ae`). No desenvolvimento, preparei o ambiente e o esquema inicial (`2f1383c`), criei a base de testes do front-end (`c776043`) e a descoberta recursiva dos testes de back-end (`af91705`). Integrei o fluxo de projetos (`d861fa4`), implementei regras configuráveis e versionadas de completude de PBIs (`48b8c24`, `c23df14`, `bf2caba`) e consolidei o domínio de épicos preservando compatibilidade com contratos existentes (`e1e222d`). Também contribuí para melhorias na busca e na aplicação da identidade visual da PRO4TECH (`0542d85`, `01a4678`) e para correções de privacidade de perfis de desenvolvedores e do fluxo de respostas com evidências (`b146991`, `53358bf`). O [histórico de commits](https://github.com/Galaticos-API/API-4/commits/main/) registra essas contribuições individuais dentro de um produto construído em equipe.
 
-#### Tecnologias Utilizadas
+O sistema usa **TypeScript** e **Node.js** nos serviços e na aplicação web; **React** e **Vite** na interface; **Python** no serviço de IA; **PostgreSQL** para persistência e **pgvector** para busca vetorial. **Ollama** executa localmente os modelos de linguagem. **Docker Compose** organiza os serviços do ambiente; **Nginx** faz parte da infraestrutura web; **n8n** apoia fluxos de ingestão; **Multer** trata envio de arquivos; **OpenAPI/Swagger** documenta contratos e rotas; e **Server-Sent Events** viabiliza respostas transmitidas em fluxo. **GitHub Actions** executa verificações automatizadas, enquanto GitHub, Git, Trello e Figma apoiam revisão de código, planejamento e design (GALATICOS-API, 2026).
 
-- **Python** — linguagem da API e dos componentes de processamento de dados;
-- **FastAPI** — exposição dos endpoints para consulta dos indicadores e dados históricos;
-- **Pandas** — organização, concatenação e conversão dos dados coletados do Banco Central nos scripts de coleta;
-- **TypeScript** — implementação da interface e integração com os dados da API;
-- **HTML e CSS** — estrutura e apresentação da interface web;
-- **Dados abertos do Banco Central do Brasil** — fonte dos indicadores econômicos e de crédito apresentados. O repositório também disponibiliza um notebook Google Colab para acesso aos dados;
-- **Figma** — prototipação da interface;
-- **ClickUp, Git e GitHub** — planejamento e acompanhamento das tarefas, versionamento e colaboração.
+## 3. CONSIDERAÇÕES FINAIS
 
-#### Contribuições Pessoais
+Os três projetos apresentados registram minha formação nas APIs da Fatec São José dos Campos, da aplicação desktop para gestão de PDIs ao sistema de análise de crédito e à plataforma de requisitos e conhecimento. Cada iniciativa partiu de um contexto distinto e exigiu transformar necessidades de uma empresa parceira em funcionalidades, dados e interfaces que pudessem ser avaliados a cada entrega.
 
-Atuei como **desenvolvedor**. No início do projeto implementei uma API com FastAPI para acesso aos dados (`38fdb7c`) e a página inicial com filtros de indicadores e classificação dos estados (`e4fb34b`). Também implementei funções para captura dos dados filtrados (`0738d32`), o endpoint de ranking de oportunidades com score (`3d0739d`) e participei da revisão da normalização e do cálculo desse score (`f0a9cf3`). Na interface, trabalhei em gráficos históricos com múltiplos indicadores, filtros por estado e correções de escala e overflow (`1576102`, `bdad529`), além de melhorias de UX na guia de análises (`7bc414b`). Na etapa de adaptação para dispositivos móveis e tablets, contribuí para a responsividade do dashboard, gráficos, mapa do Brasil, filtros, cartões e tabelas (`f5436d9`, `50bdd85`, `752e335`).
+No Capyjavas, desenvolvi recursos de cadastro, navegação e dashboards em Java/JavaFX conectados a uma base MySQL. No Ctrl+Z, ampliei minha experiência com APIs em Python/FastAPI, dados públicos, scores e visualizações responsivas. No Sinapse, além de facilitar o Scrum, trabalhei em regras de qualidade, integração de fluxos, testes e recursos ligados a busca e evidências. Essa progressão ampliou minha prática com desenvolvimento full-stack, persistência, interfaces e trabalho colaborativo.
 
-#### Hard Skills
+Entre os desafios concretos, corrigi o suporte do dashboard aos diferentes perfis de usuário no Capyjavas, tratei estados de carregamento e filtros em gráficos históricos no Ctrl+Z e ajudei a validar regras de completude, compatibilidade de contratos e respostas com evidências no Sinapse. Esses trabalhos exigiram atenção a requisitos, análise dos efeitos das alterações e integração com os componentes mantidos pela equipe.
 
-- **Python e FastAPI** — faço/uso com autonomia em endpoints e acesso aos dados;
-- **TypeScript** — faço/uso com autonomia em componentes e interações da interface;
-- **Visualização de dados** — faço/uso com autonomia em gráficos, filtros e apresentação de indicadores;
-- **HTML e CSS responsivo** — faço/uso com autonomia na adaptação para dispositivos móveis e tablets;
-- **Integração com dados públicos** — faço/uso com ajuda na coleta e preparação de dados do Banco Central;
-- **Git e GitHub** — faço/uso com autonomia em desenvolvimento colaborativo e integração de alterações.
+Minha trajetória acadêmica também inclui uma particularidade: não cursei a API-1 porque estudava na Fatec Taubaté, unidade sem a metodologia de Aprendizagem por Projetos Integrados. As APIs dos semestres 2, 3 e 4 na Fatec SJC representam, portanto, as experiências de projeto integrador que realizei durante o curso. Elas complementam minha experiência profissional na área de desenvolvimento e sustentam meus próximos passos em desenvolvimento web, UI/UX e engenharia de software.
 
-#### Soft Skills
+<a id="referencias-bibliograficas"></a>
 
-- **Resolução de problemas:** ao identificar carregamento infinito de um gráfico durante a troca de abas, investiguei o fluxo e corrigi o comportamento (`909415d`). Também tratei cenários de lista vazia e filtros na API de histórico (`512502b`), evitando que esses estados interrompessem o uso da análise.
-- **Adaptabilidade:** revisei a experiência em telas menores por meio de mudanças específicas em dashboard, mapa, gráficos e controles touch, respondendo às necessidades de uso em tablets e celulares.
-- **Colaboração:** os commits do projeto incluem integração de alterações entre branches de interface, API e `main`; essas entregas exigiram coordenar contratos de dados entre a API FastAPI e a interface TypeScript.
+## REFERÊNCIAS BIBLIOGRÁFICAS
 
-### Quarto semestre — API-4 (2026-2): Sinapse — Base Inteligente de Requisitos e Conhecimento
+CAPYJAVAS. *Sistema de PDI*. GitHub, 2025. Disponível em: <https://github.com/eloa-ramos/Capyjavas>. Acesso em: 4 dez. 2026.
 
-**Empresa parceira:** PRO4TECH — Digital Tech Transformation, fábrica de software que atua com squads e práticas de DevOps. Projeto Integrador do Grupo Galáticos na Fatec São José dos Campos, sob orientação do Prof. Jessen Vidal. No projeto, assumi o papel de **Scrum Master**.
+CTRLZ-API. *API-3Semestre: análise de crédito*. GitHub, 2026. Disponível em: <https://github.com/CtrlZ-API/API-3Semestre>. Acesso em: 4 dez. 2026.
 
-**Problema:** Fábricas de software precisam estruturar e manter requisitos, decisões e documentação ao longo do desenvolvimento. Quando esse conhecimento fica espalhado em documentos e ferramentas sem ligação com o backlog, torna-se difícil localizar contexto, reutilizar decisões e entender por que um requisito foi definido de determinada forma.
-
-**Solução:** A equipe desenvolveu uma plataforma web que organiza projetos em épicos, features, PBIs e critérios de aceitação, centralizando documentos e decisões associados. A solução inclui busca contextual e recursos de IA com recuperação de evidências, para ajudar a consultar o conhecimento do projeto e apoiar o trabalho de especificação.
-
-**Repositório:** [github.com/Galaticos-API/API-4](https://github.com/Galaticos-API/API-4)
-
-#### Tecnologias Utilizadas
-
-- **TypeScript e Node.js** — implementação dos serviços e do front-end web;
-- **React 19** — componentes e fluxos da interface da aplicação;
-- **Python 3.11** — serviço de IA e processamento associado à busca e às respostas;
-- **PostgreSQL 16** — persistência dos projetos, requisitos, documentos e demais dados;
-- **pgvector** — armazenamento e consulta de representações vetoriais usadas na recuperação de conhecimento;
-- **Ollama** — execução local de modelos de linguagem, conforme a arquitetura documentada;
-- **Docker Compose** — configuração do ambiente local e dos serviços do sistema;
-- **OpenAPI** — documentação dos contratos dos endpoints;
-- **GitHub, Git e Trello** — versionamento, revisão de pull requests e acompanhamento das tarefas Scrum;
-- **Figma** — design system e protótipo navegável da interface.
-
-#### Contribuições Pessoais
-
-Além de facilitar o Scrum, contribuí diretamente para o produto. Como **Scrum Master**, registrei as atribuições iniciais das tarefas e a rastreabilidade do planejamento (`5f42a2f`, `2ad30fe`), alinhei o plano de sprint com histórias e tarefas (`f71e472`) e documentei validações e a rotina de Scrum (`7e882ae`).
-
-No código e na integração, preparei a configuração de desenvolvimento e o esquema inicial (`2f1383c`), criei a base de testes do front-end (`c776043`) e configurei a descoberta recursiva dos testes do back-end (`af91705`). Também integrei o fluxo de projetos (`d861fa4`), apliquei as regras configuráveis e versionadas de completude de PBIs (`48b8c24`, `c23df14`, `bf2caba`) e consolidei o domínio de épicos, mantendo compatibilidade com contratos anteriores (`e1e222d`). Mais tarde, contribuí com melhorias na busca de projetos e na aplicação do visual da PRO4TECH (`0542d85`, `01a4678`), além de correções de privacidade em perfis de desenvolvedores e no fluxo de respostas com evidências (`b146991`, `53358bf`). Essas mudanças estão registradas no histórico do repositório; os commits não são uma medida isolada de todo o trabalho de planejamento e facilitação feito em equipe.
-
-#### Hard Skills
-
-- **Scrum, planejamento de sprint e organização de backlog** — faço/uso com autonomia no papel de Scrum Master;
-- **TypeScript, Node.js e React** — faço/uso com autonomia em fluxos e integração de funcionalidades do front-end e back-end;
-- **PostgreSQL** — faço/uso com ajuda em esquema, regras de persistência e validação local;
-- **Testes automatizados e integração contínua** — faço/uso com ajuda na criação de estrutura, execução e manutenção de verificações;
-- **APIs REST e contratos OpenAPI** — faço/uso com autonomia na integração e preservação de compatibilidade entre módulos;
-- **GitHub e revisão de pull requests** — faço/uso com autonomia no fluxo de branches, integração e registro das alterações.
-
-#### Soft Skills
-
-- **Liderança servidora e facilitação:** registrei as atribuições das primeiras tarefas, ajudei a manter a relação entre backlog, histórias e entregas e documentei validações de sprint. Isso deu visibilidade ao trabalho e apoiou a coordenação da equipe sem concentrar as decisões de implementação em uma única pessoa.
-- **Pensamento crítico e atenção à qualidade:** durante a validação das regras de completude de PBIs, comparei os casos cobertos com as regras de aplicabilidade do protótipo e ajustei a integração para tratar configurações versionadas (`48b8c24`, `bf2caba`). Também acrescentei verificações de teste relacionadas à validação e à concorrência (`1b242df`, `6f9650b`).
-- **Comunicação e colaboração:** documentei decisões de sprint, configuração local e resultados de validação para que outras pessoas pudessem reproduzir o ambiente e acompanhar pendências. No trabalho de integração, preservei compatibilidade com contratos existentes ao consolidar o domínio de épicos (`e1e222d`).
-
-### Observação sobre a API-1
-
-Não cursei a API-1 porque, naquele período, eu era estudante da Fatec Taubaté, unidade que não adota a metodologia de Aprendizagem por Projetos Integradores. Assim, este portfólio documenta as APIs realizadas nos semestres 2, 3 e 4 do curso na Fatec São José dos Campos.
-
-
+GALATICOS-API. *API-4: Sinapse — base inteligente de requisitos e conhecimento*. GitHub, 2026. Disponível em: <https://github.com/Galaticos-API/API-4>. Acesso em: 4 dez. 2026.
 
