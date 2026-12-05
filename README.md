@@ -5,7 +5,7 @@
 
 <br>
 
-**CAUAN GABRIEL**
+**CAUAN GABRIEL DA SILVA RESENDE NASCIMENTO**
 
 <br><br>
 
@@ -24,7 +24,7 @@ São José dos Campos
 
 <div align="center">
 
-**CAUAN GABRIEL**
+**CAUAN GABRIEL DA SILVA RESENDE NASCIMENTO**
 
 <br>
 
@@ -63,7 +63,7 @@ Agradeço à Faculdade de Tecnologia de São José dos Campos e aos professores 
 
 </div>
 
-Este trabalho reúne três projetos de Aprendizagem por Projetos Integrados desenvolvidos por Cauan Gabriel durante o curso de Análise e Desenvolvimento de Sistemas da Fatec São José dos Campos, entre 2025 e 2026. As iniciativas partiram de desafios apresentados pelas empresas Youtan, DM e PRO4TECH e foram realizadas em equipe com entregas incrementais. O Capyjavas é uma aplicação desktop para centralizar Planos de Desenvolvimento Individual e acompanhar metas e resultados de colaboradores. O Ctrl+Z é uma plataforma de análise de crédito que organiza dados públicos do Banco Central do Brasil em indicadores, séries históricas e um ranking de oportunidades regionais. O Sinapse é uma plataforma web para estruturar requisitos e preservar conhecimento técnico de projetos, com busca contextual e recursos de Inteligência Artificial. O texto destaca as contribuições do autor: desenvolvimento de telas, dashboards, APIs, visualizações e regras de qualidade, além da facilitação Scrum no quarto semestre. O autor não cursou a API-1 porque estudava na Fatec Taubaté, unidade que não adota essa metodologia.
+Este trabalho reúne três projetos de Aprendizagem por Projetos Integrados desenvolvidos por Cauan Gabriel da Silva Resende Nascimento durante o curso de Análise e Desenvolvimento de Sistemas da Fatec São José dos Campos, entre 2025 e 2026. As iniciativas partiram de desafios apresentados pelas empresas Youtan, DM e PRO4TECH e foram realizadas em equipe com entregas incrementais. O Capyjavas é uma aplicação desktop para centralizar Planos de Desenvolvimento Individual e acompanhar metas e resultados de colaboradores. O Ctrl+Z é uma plataforma de análise de crédito que organiza dados públicos do Banco Central do Brasil em indicadores, séries históricas e um ranking de oportunidades regionais. O Sinapse é uma plataforma web para estruturar requisitos e preservar conhecimento técnico de projetos, com busca contextual e recursos de Inteligência Artificial. O texto destaca as contribuições do autor: desenvolvimento de telas, dashboards, APIs, visualizações e regras de qualidade, além da facilitação Scrum no quarto semestre. O autor não cursou a API-1 porque estudava na Fatec Taubaté, unidade que não adota essa metodologia.
 
 **Palavras-chave:** Aprendizagem por Projetos Integrados; Scrum; desenvolvimento de software; análise de crédito; engenharia de requisitos.
 
@@ -75,7 +75,7 @@ Este trabalho reúne três projetos de Aprendizagem por Projetos Integrados dese
 
 </div>
 
-This work presents three Integrated Project-Based Learning (API) projects developed by Cauan Gabriel during the Systems Analysis and Development program at Fatec São José dos Campos between 2025 and 2026. The projects addressed challenges proposed by Youtan, DM, and PRO4TECH and were delivered collaboratively in iterative cycles. Capyjavas is a desktop application that centralizes Individual Development Plans and tracks employee goals and results. Ctrl+Z is a credit analysis platform that organizes public data from the Central Bank of Brazil into indicators, historical series, and a regional opportunity ranking. Sinapse is a web platform for structuring software requirements and preserving project knowledge, with contextual search and Artificial Intelligence features. This portfolio describes the author's contributions to screens, dashboards, APIs, visualizations, and quality rules, as well as Scrum facilitation during the fourth semester. The author did not take API-1 because he was studying at Fatec Taubaté, which does not use this methodology.
+This work presents three Integrated Project-Based Learning (API) projects developed by Cauan Gabriel da Silva Resende Nascimento during the Systems Analysis and Development program at Fatec São José dos Campos between 2025 and 2026. The projects addressed challenges proposed by Youtan, DM, and PRO4TECH and were delivered collaboratively in iterative cycles. Capyjavas is a desktop application that centralizes Individual Development Plans and tracks employee goals and results. Ctrl+Z is a credit analysis platform that organizes public data from the Central Bank of Brazil into indicators, historical series, and a regional opportunity ranking. Sinapse is a web platform for structuring software requirements and preserving project knowledge, with contextual search and Artificial Intelligence features. This portfolio describes the author's contributions to screens, dashboards, APIs, visualizations, and quality rules, as well as Scrum facilitation during the fourth semester. The author did not take API-1 because he was studying at Fatec Taubaté, which does not use this methodology.
 
 **Keywords:** Integrated Project-Based Learning; Scrum; software development; credit analysis; requirements engineering.
 
@@ -103,7 +103,7 @@ This work presents three Integrated Project-Based Learning (API) projects develo
 
 ## 1. INTRODUÇÃO
 
-Este trabalho apresenta os projetos de Aprendizagem por Projetos Integrados (API) desenvolvidos por Cauan Gabriel no curso de Análise e Desenvolvimento de Sistemas (ADS) da Faculdade de Tecnologia de São José dos Campos — Prof. Jessen Vidal. Minha trajetória no ensino superior começou na Fatec Taubaté. Como aquela unidade não adota a metodologia API, não cursei a API-1. Ao ingressar na Fatec São José dos Campos, passei a desenvolver projetos integradores e participei das APIs dos semestres 2, 3 e 4, reunidas neste portfólio.
+Este trabalho apresenta os projetos de Aprendizagem por Projetos Integrados (API) desenvolvidos por Cauan Gabriel da Silva Resende Nascimento no curso de Análise e Desenvolvimento de Sistemas (ADS) da Faculdade de Tecnologia de São José dos Campos — Prof. Jessen Vidal. Minha trajetória no ensino superior começou na Fatec Taubaté. Como aquela unidade não adota a metodologia API, não cursei a API-1. Ao ingressar na Fatec São José dos Campos, passei a desenvolver projetos integradores e participei das APIs dos semestres 2, 3 e 4, reunidas neste portfólio.
 
 A metodologia API aproxima os conteúdos do curso de desafios de empresas e instituições. Os projetos descritos neste documento foram desenvolvidos em equipes, com organização de tarefas e entregas por ciclos. Os desafios trataram da gestão de Planos de Desenvolvimento Individual, da análise regional de oportunidades de crédito e da estruturação de requisitos e conhecimento em fábricas de software.
 
