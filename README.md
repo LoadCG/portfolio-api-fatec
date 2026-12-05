@@ -117,10 +117,7 @@ O capítulo 2 apresenta os projetos em ordem cronológica, seus problemas, solu�
 
 ### 1.1 CONTATOS
 
-- [GitHub](https://github.com/LoadCG)
-- [LinkedIn](https://www.linkedin.com/in/cauangabrielsrn)
-- [Portfólio pessoal](https://cauangabriel.com.br)
-- [E-mail institucional](mailto:cauan.nascimento@aluno.cps.sp.gov.br)
+[GitHub](https://github.com/LoadCG) · [LinkedIn](https://www.linkedin.com/in/cauangabrielsrn) · [Portfólio pessoal](https://cauangabriel.com.br) · [E-mail institucional](mailto:cauan.nascimento@aluno.cps.sp.gov.br)
 
 ## 2. PROJETOS
 
